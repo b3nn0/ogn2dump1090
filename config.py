@@ -30,7 +30,7 @@ metar_source = None
 
 # If set to True, aircraft addresses indicated as non-icao will receive a "~" prefix for readsb to not merge them with
 # a potential ICAO address aircraft.
-# If set to false, all OGN addresses are passed as if they were ICAO adresses.
+# If set to false, all OGN addresses are passed as if they were ICAO addresses.
 # This mainly helps with SafeSky targets when an aprs_subscribe_filter is set. These
 # ALWAYS report as OGN adresses, despite actually being valid ICAO adresses.
 respect_ogn_address_type = True
